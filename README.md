@@ -26,11 +26,3 @@ An interactive data analytics and business intelligence project for a **Smart Co
 
 * **Microsoft Excel** — Data storage and preparation (`Smart Coffee Shop.xlsx`)
 * **Microsoft Power BI Desktop** — Data modeling, DAX/visuals, and interactive dashboarding (`Dashboard.pbix`)
-```[cite: 1]
-
-### How to Add It to GitHub
-1. Open your repository on GitHub and click **Add file** -> **Create new file** (or click `README.md` if you already created one and click the **pencil** icon to edit).
-2. Paste the Markdown content above into the editor.
-3. Scroll down to **Commit changes**, enter a short commit message like `Add README.md for Smart Coffee Shop project`, and click **Commit changes**.
-
-Would you like to tailor the **Key Highlights & Metrics** section with specific KPIs or chart names from your dashboard?
